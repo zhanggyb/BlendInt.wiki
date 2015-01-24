@@ -1,14 +1,12 @@
 ## Table of Contents
 
-1. Overview
-	- [Introduction](overview/introduction)
-	- [License](overview/license)
-	- [Known Issues](overview/known_issues)
-	- [Roadmap](overview/roadmap)
-2. Build and Installation
-3. Using BlendInt
+1. [Home](https://github.com/zhanggyb/BlendInt/wiki)
+2. [Known Issues](overview/known_issues)
+3. [Roadmap](overview/roadmap)
+4. Build and Installation
+5. Using BlendInt
 	- [Hello World!](usage/hello_world)
-4. Programming Guide
+6. Programming Guide
 	- Basic Class Diagram
 	- Layout
 	- Draw
@@ -22,9 +20,9 @@
 	- [Write your custom Widget](guide/write_your_widget)
 	- [Write your custom Container](guide/write_your_container)
 	- Themes
-5. API Reference
-5. Code Documentation
+7. API Reference
+8. Code Documentation
 	- IDE Setup
 	- Code Layout
-6. Reporting a Bug
-7. FAQ
+9. Reporting a Bug
+10. FAQ
