@@ -1,8 +1,8 @@
 ## Table of Contents
 
 1. [Home](https://github.com/zhanggyb/BlendInt/wiki)
-2. [Known Issues](known_issues)
-3. [Roadmap](roadmap)
+2. [Roadmap](roadmap)
+3. [Known Issues](known_issues)
 4. Build and Installation
 	- Get the Souce
 	- CMake
@@ -13,20 +13,20 @@
 5. Using BlendInt
 	- H/W Requirements
 	- Fontconfig and Fonts
-	- [Hello World!](usage/hello_world)
+	- Hello World!
 6. Programming Guide
 	- Basic Class Diagram
 	- Layout
 	- Draw
 		+ Draw with OpenGL APIs
 		+ Draw with Predefined Shaders
-	- [Use CppEvents](guide/cpp_events)
+	- [Use CppEvents](fast_delegate)
 	- Process HID events from window system
-	- [Memory Management](guide/memory_management)
-	- [MVC for ListView/TreeView](guide/mvc)
-	- [Off-screen Render with FBO](guide/fbo)
-	- [Write your custom Widget](guide/write_your_widget)
-	- [Write your custom Container](guide/write_your_container)
+	- Memory Management
+	- MVC for ListView/TreeView
+	- Off-screen Render with FBO
+	- Write your custom Widget
+	- Write your custom Container
 	- Themes
 7. API Reference
 8. Code Documentation
