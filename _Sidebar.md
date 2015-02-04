@@ -3,12 +3,11 @@
 1. [Home](https://github.com/zhanggyb/BlendInt/wiki)
 2. [Roadmap](roadmap)
 3. [Known Issues](known_issues)
-4. Build and Installation
-	- Get the Souce
-	- CMake
+4. [Build from Source](build)
 	- Install Dependencies
-		+ on Linux
-		+ on Mac
+	- Get the Souce
+	- Cmake Configuration
+	- Build
 	- Installation
 5. Using BlendInt
 	- H/W Requirements

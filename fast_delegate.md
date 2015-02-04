@@ -2,10 +2,12 @@
 
 # Use CppEvents
 
-**Note**: the original quick guide is on
+**Note**: the original quick guide of CppEvents is on
   http://code.google.com/p/cpp-events/
 
-[CppEvents](code.google.com/p/cpp-events) is a Event/delegate (signal/slot) mechanism implementation for C++, based on [Fast C++ Delegate](http://www.codeproject.com/Articles/13287/Fast-C-Delegate)
+[CppEvents](code.google.com/p/cpp-events) is a Event/delegate
+(signal/slot) mechanism implementation for C++, based on
+[Fast C++ Delegate](http://www.codeproject.com/Articles/13287/Fast-C-Delegate)
 
 ## Code Layout
 
@@ -18,15 +20,15 @@ The source code of CppEvents in BlendInt:
 
 ## Initialization
 
-The CppEvents module stores some data in thread-local storage and this data must be
-initialized before BlendInt can be used. Per-process initialization and
-deinitialization is done by creating instance of the class
-`Cpp::Events::ProcessInit` on the stack of the `main()` function. This
-class does nothing more than invoking static function
+The CppEvents module stores some data in thread-local storage and this
+data must be initialized before BlendInt can be used. Per-process
+initialization and deinitialization is done by creating instance of
+the class `Cpp::Events::ProcessInit` on the stack of the `main()`
+function. This class does nothing more than invoking static function
 `Cpp::Events::constructProcessData()` in constructor and
-`Cpp::Events::destructProcessData()` in destructor, but it is preferable
-to use `Cpp::Events::ProcessInit` class instead of calling these
-functions directly, because it is exception-safe.
+`Cpp::Events::destructProcessData()` in destructor, but it is
+preferable to use `Cpp::Events::ProcessInit` class instead of calling
+these functions directly, because it is exception-safe.
 
 Example 1. Per-process library initialization.
 
@@ -51,7 +53,7 @@ in constructor and `Cpp::Events::destructThreadData()` in destructor.
 
 Example 2. Per-thread library initialization.
 
-```
+```c++
 void myThreadProc(void * threadParam)
 {
     Cpp::Events::ThreadInit threadInit;
@@ -67,41 +69,50 @@ Event object has two interfaces
   - one for invocation
   - and another for managing connections.
 
-The first one is used by sender object to perform notifications.
-The second one is used by receiver objects (or by the third party) to connect and disconnect event handlers.  Unlike
-Boost.Signals and other template-based implementations, Cpp::Events
-separates these two interfaces. So event in Cpp::Events implementation
-is represented by the two entities.  The first one is a member
-variable of template class `Cpp::Event<>`. The second one is a member
-function that takes no arguments and returns temporary object of class
-`Cpp::EventRef<>` constructed from a reference to that variable. The
-variable is an event implementation itself. The function is a provider
-of the connection management interface. To draw an analogy with C#,
-the function is an event itself, and the variable is an underlying
+The first one is used by sender object to perform notifications.  The
+second one is used by receiver objects (or by the third party) to
+connect and disconnect event handlers.
+
+Unlike Boost.Signals and other template-based implementations,
+Cpp::Events separates these two interfaces. So event in Cpp::Events
+implementation is represented by the two entities.
+
+The first one is a member variable of template class
+`Cpp::Event<>`. The second one is a member function that takes no
+arguments and returns temporary object of class `Cpp::EventRef<>`
+constructed from a reference to that variable. The variable is an
+event implementation itself. The function is a provider of the
+connection management interface. To draw an analogy with C#, the
+function is an event itself, and the variable is an underlying
 multicast delegate.
+
+A typical example in BlendInt to declare events is the AbstractButton:
 
 Example 3. Button class with 'clicked' event.
 
 ```c++
-class Button : public Widget
+class AbstractButton : public Widget
 {
 public:
-    Button(Widget * parentWidget);
+
+    AbstractButton();
 
     // Event connection interface
-    Cpp::EventRef<> clicked() { return clicked_; }
+    Cpp::EventRef<AbstractButton*> clicked() { return clicked_; }
+
 protected:
-    virtual void mouseDown(MouseParams const & mouseParams);
+    virtual ResponseType PerformMousePress (const Context* context);
+
 private:
     // Event implementation
-    Cpp::Event clicked_;
+    Cpp::Event<AbstractButton*> clicked_;
 };
 
-void Button::mouseDown(MouseParams const & mouseParams)
+ResponseType AbstractButton::PerformMousePress(const Context* context)
 {
-    if(mouseParams.button() == MouseParams::LeftButton)
+    // if left mouse button:
     {
-        clicked_.fire();
+        clicked_.fire(this);
     }
 }
 ```
@@ -161,7 +172,7 @@ arguments for template classes Cpp::Event<> and Cpp::EventRef<>.
 
 Example 5. Checkbox class.
 
-```
+```c++
 class CheckBox : public Widget
 {
 public:
@@ -191,7 +202,7 @@ Cpp::Event<> and Cpp::EventRef<>.
 
 Example 6. Combo box class.
 
-```
+```c++
 class ComboBox : public Widget
 {
 public:
@@ -221,19 +232,6 @@ void ComboBox::setCurrentItem(int i)
 ```
 
 ## Signature Transformation
-
-•	Initialization
-•	Declaring Events
-•	Connecting Events
-•	Arguments
-•	Signature Transformation
-o	Parametrization
-o	Argument Conversion
-o	Discarding Arguments
-•	Event Chaining
-•	Virtual Events
-
-Signature Transformation
 
 ### Parametrization
 
