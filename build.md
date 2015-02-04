@@ -62,6 +62,7 @@ $ sudo yum install cmake OpenImageIO-devel boost-devel freetype-devel fontconfig
 ## Get the Source
 
 Use git to checkout the latest master:
+
 ```shell
 $ git clone https://github.com/zhanggyb/BlendInt.git
 ```
@@ -69,18 +70,20 @@ $ git clone https://github.com/zhanggyb/BlendInt.git
 If you want to compile the latest GLFW too, checkout the 'extern/glfw'
 submodule:
 
-```shell $ git submodule init extern/glfw ```
+```shell
+$ git submodule update --init extern/glfw
+```
 
 If you want to build some demos too, checkout the 'demo' submodule:
 
 ```shell
-$ git submodule init demo
+$ git submodule update --init demo
 ```
 
 If you want to compile unit test, checkout the 'test' submodule:
 
 ```shell
-$ git submodule init test
+$ git submodule update --init test
 ```
 
 If you want to checkout all source code including submodules in one
