@@ -47,8 +47,22 @@ $ sudo pacman -S cmake openimageio boost freetype fontconfig
 
 Use apt-get in Ubuntu:
 
+Install git and C++ compiler:
+
 ```shell
-$ sudo apt-get install cmake libopenimageio-dev libboost-dev
+$ sudo apt-get install git g++
+```
+
+Install packages required by BlendInt:
+
+```shell
+$ sudo apt-get install cmake libopenimageio-dev libboost-dev libboost-filesystem-dev libboost-system-dev libboost-thread-dev libfreetype6-dev libfontconfig1-dev mesa-common-dev libgl1-mesa-dev libglu1-mesa-dev
+```
+
+Install packages required by GLFW3.1:
+
+```shell
+$ sudo apt-get install libxrandr-dev libxinerama-dev libxi-dev libxcursor-dev
 ```
 
 #### Install Dependencies in Fedora
@@ -74,6 +88,14 @@ submodule:
 $ git submodule update --init extern/glfw
 ```
 
+> Note
+
+> Not all Linux distribution (e.g. Ubuntu 14.04) provides GLFW 3.1+, so by 
+> default, cmake option WITH_BUILTIN_GLFW3 is ON.
+
+> You should allways checkout this submodule. Otherwise, please install the
+> correct GLFW manually and build with -DWITH_BUILTIN_GLFW3=FALSE.
+
 If you want to build some demos too, checkout the 'demo' submodule:
 
 ```shell
@@ -86,8 +108,7 @@ If you want to compile unit test, checkout the 'test' submodule:
 $ git submodule update --init test
 ```
 
-If you want to checkout all source code including submodules in one
-command:
+To checkout all source code including submodules in one command:
 
 ```shell
 $ git clone --recursive https://github.com/zhanggyb/BlendInt.git
@@ -134,7 +155,7 @@ $ cmake <source dir> -DWITH_GLFW3_DEMO=TRUE
 To run a demo:
 
 ```shell
-$ ./bin/glfw_demo
+$ ./bin/tutorial01
 ```
 
 ### Build and Run Unit Tests
