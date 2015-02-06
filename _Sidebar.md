@@ -4,11 +4,11 @@
 2. [Roadmap](roadmap)
 3. [Known Issues](known_issues)
 4. [Build from Source](build)
-	- Install Dependencies
-	- Get the Souce
-	- Cmake Configuration
-	- Build
-	- Installation
+	- [Install Dependencies](build#install-the-dependencies)
+	- [Get the Souce](build#get-the-source)
+	- [Cmake Configuration](build#cmake-configuration)
+	- [Build](build#build)
+	- [Installation](build#installation)
 5. Using BlendInt
 	- H/W Requirements
 	- Fontconfig and Fonts
