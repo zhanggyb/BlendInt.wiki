@@ -1,8 +1,17 @@
-# Roadmap
 
 ## Roadmap of Version 0.1
 
-Here is the features planed in version 0.1:
+There're only 2 main targets of 0.1:
+
+- For my own use
+- For technical preview
+
+So it will not be a stable version, part of the code is experimental,
+ and not all UI elements will be implemented with attention to
+ detail. But the framework of this toolkit, as well as this wiki site,
+ should be ready for public preview and discussion.
+
+Here is a feature list planed in version 0.1:
 
 - OpenGL 3.3 support
 - Predefine shaders for widget, text, etc.
@@ -42,8 +51,9 @@ Here is the features planed in version 0.1:
  	- Node system
  	- Audio system
 - Theme
-- Thread
-- API documents with Doxygen
+- Thread support
+
+More information: https://github.com/zhanggyb/BlendInt/milestones/0.1
 
 Schedule of version 0.1: TBD
 

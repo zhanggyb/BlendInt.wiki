@@ -28,10 +28,10 @@
 	- Write your custom Container
 	- Themes
 7. API Reference
-8. Code Documentation
-	- IDE Setup
+8. Development
+	- [IDE Setup](ide_setup)
 		+ Eclipse
 		+ Xcode
-	- Code Layout
+	- [Code Layout](code_layout)
 9. Reporting a Bug
 10. FAQ
