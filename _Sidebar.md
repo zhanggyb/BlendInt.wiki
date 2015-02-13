@@ -13,8 +13,11 @@
 	- H/W Requirements
 	- Fontconfig and Fonts
 	- Hello World!
+	- Compile
+	- Use BlendInt in real time app
+	- Use BlendInt in non-real time app
 6. Programming Guide
-	- Basic Class Diagram
+	- [Basic Class Diagrams](class_diagrams)
 	- Layout
 	- Draw
 		+ Draw with OpenGL APIs

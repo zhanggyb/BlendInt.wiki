@@ -20,13 +20,12 @@
 ├── intern
 │   └── blendint
 │       ├── include
-│       │   └── blendint
-│       │       ├── core
-│       │       ├── cppevents
-│       │       ├── font
-│       │       ├── gui
-│       │       ├── opengl
-│       │       └── stock
+│       │   ├── core
+│       │   ├── cppevents
+│       │   ├── font
+│       │   ├── gui
+│       │   ├── opengl
+│       │   └── stock
 │       └── source
 │           ├── CMakeLists.txt
 │           ├── core
