@@ -33,7 +33,7 @@ Here is a feature list planed in version 0.1:
  	- File selector
   	- Color selector
 	- A simple textedit widget
- 	- ListView/TreeView/TableView
+ 	- Item views based on MVC: ListView/TreeView/TableView
  	- ImageView
  	- Optional [OpenCV](http://www.opencv.org) support (with -DENABLE_OPENCV=TRUE)
  	- VideoView (based on FFMPEG)
@@ -48,9 +48,9 @@ Here is a feature list planed in version 0.1:
   	- Tab
  	- Stack
  	- 3D viewport
- 	- Node system
- 	- Audio system
-- Theme
+ 	- NodeView and node system
+- Audio system
+- Theme support and a theme editor
 - Thread support
 
 More information: https://github.com/zhanggyb/BlendInt/milestones/0.1
