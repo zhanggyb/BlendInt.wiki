@@ -68,6 +68,7 @@ There're advantages and disadvantages in this toolkit:
 	+ It provides same look and feel in different OS, because all UI
       elements are drawing with OpenGL API.
 	+ Better performance comes with better graphic card.
+  + Share buffer with OpenCL.
 	+ TBD
 - Disadvantage
 	+ Depends on H/W, this toolkit need OpenGL 3.3+ API support, it
@@ -78,7 +79,7 @@ There're advantages and disadvantages in this toolkit:
 	+ No input method support. (currently, it should be fixed but need
       interaction with the native window system)
 	+ When programming, you have to consider when should send a
-      refresh event to the OpenGL window manully. (See the programming
+      refresh request to the OpenGL window manully. (See the programming
       guide page).
 	+ TBD
 

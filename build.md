@@ -69,8 +69,22 @@ $ sudo apt-get install libxrandr-dev libxinerama-dev libxi-dev libxcursor-dev
 
 Use yum in Fedora:
 
+Install git and C++ compiler:
+
 ```shell
-$ sudo yum install cmake OpenImageIO-devel boost-devel freetype-devel fontconfig-devel
+$ sudo yum install git gcc-c++
+```
+
+Install packages required by BlendInt:
+
+```shell
+$ sudo yum install cmake OpenImageIO-devel boost-devel freetype-devel fontconfig-devel mesa-libGL-devel mesa-libGLU-devel
+```
+
+Install packages required by GLFW3.1:
+
+```shell
+$ sudo yum install libXrandr-devel libXinerama-devel libXi-devel libXcursor-devel
 ```
 
 ## Get the Source
@@ -90,7 +104,7 @@ $ git submodule update --init extern/glfw
 
 > Note
 
-> Not all Linux distribution (e.g. Ubuntu 14.04) provides GLFW 3.1+, so by 
+> Not all Linux distribution (e.g. Ubuntu 14.04) provides GLFW 3.1+, so by
 > default, cmake option WITH_BUILTIN_GLFW3 is ON.
 
 > You should allways checkout this submodule. Otherwise, please install the
