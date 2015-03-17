@@ -12,11 +12,13 @@
 5. Using BlendInt
 	- H/W Requirements
 	- Fontconfig and Fonts
-	- Hello World!
-	- Compile
-	- Use BlendInt in real time app
-	- Use BlendInt in non-real time app
-6. Programming Guide
+	- Compile with BlendInt
+		- "Hello World" example
+	- Tips
+		- Use BlendInt in real time app
+		- Use BlendInt in non-real time app
+6. [Gallery](gallery)
+7. Programming Guide
 	- [Basic Class Diagrams](class_diagrams)
 	- Layout
 	- Draw
@@ -30,11 +32,11 @@
 	- Write your custom Widget
 	- Write your custom Container
 	- Themes
-7. API Reference
-8. Development
+8. API Reference
+9. Development
 	- [IDE Setup](ide_setup)
-		+ Eclipse
-		+ Xcode
+		+ [Generate Eclipse CDT project](ide_setup#generate-eclipse-cdt-project)
+		+ [Generate XCode project on OS X](ide_setup#generate-xcode-project-on-os-x)
 	- [Code Layout](code_layout)
-9. Reporting a Bug
-10. FAQ
+10-. Reporting a Bug
+11. FAQ
