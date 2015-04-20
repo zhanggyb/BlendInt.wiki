@@ -82,5 +82,5 @@ There're advantages and disadvantages in this toolkit:
       guide page).
 	+ TBD
 
-If you like this idea, please help me on the code, doc, or just give
-me a comment.
+If you like this idea, please help me on the code, doc, or just open an issue
+on https://github.com/zhanggyb/BlendInt/issues.
