@@ -14,7 +14,7 @@ Required:
 * [OpenImageIO](https://sites.google.com/site/openimageio/home) 1.1+
 * [boost](http://www.boost.org) (system, filesystem, thread)
 * [Freetype2](http://www.freetype.org)
-* [GLM](http://glm.g-truc.net)
+* [GLM](http://glm.g-truc.net) 0.9.5+
 * [Fontconfig](http://freedesktop.org/wiki/Software/fontconfig/)
 * [GLFW](http://www.glfw.org) 3.1+
 
@@ -105,11 +105,14 @@ $ git submodule update --init extern/glfw
 
 > Note
 
-> Not all Linux distribution (e.g. Ubuntu 14.04) provides GLFW 3.1+, so by
-> default, cmake option WITH_BUILTIN_GLFW3 is ON.
-
-> You should allways checkout this submodule. Otherwise, please install the
-> correct GLFW manually and build with -DWITH_BUILTIN_GLFW3=FALSE.
+> Not all Linux distribution (e.g. Ubuntu 14.04) provides GLFW 3.1+.
+>
+> You should allways checkout this submodule if you are using such distro,
+> add a cmake option to build this submodule: -DWITH_BUILTIN_GLFW3=ON
+> (this will also install glfw3 headers and binary library to
+> CMAKE_INSTALL_PREFIX if you run *make install*)
+>
+> Otherwise, please install the correct GLFW manually.
 
 If you want to build some demos too, checkout the 'demo' submodule:
 
@@ -139,8 +142,8 @@ Available cmake options:
 -DCMAKE_INSTALL_PREFIX=[base path to install BlendInt (default: /usr/local)]
 
 -DBUILD_STATIC_LIBRARY		// Build static library instead of shared (default: OFF)
--DWITH_BUILTIN_GLFW3		// Build with built-in GLFW3.1 source (default: ON)
--DWITH_BUILTIN_GLM			// Build with built-in GLM headers (default: ON)
+-DWITH_BUILTIN_GLFW3		// Build with built-in GLFW3.1 source (default: OFF)
+-DWITH_BUILTIN_GLM			// Build with built-in GLM headers (default: OFF)
 -DENABLE_OPENCV				// Enable OpenCV support (default: OFF)
 -DWITH_GPERFTOOLS			// Build with Google perftools option (default: OFF)
 -DWITH_GLFW3_DEMO			// Build GLFW3 demos (default: OFF)
@@ -197,8 +200,12 @@ $ sudo make install
 
 after build the source code.
 
-By default it will install header files to /usr/include/BlendInt, and
-install binary files to /usr/lib/libBlendInt.so.
+By default it will install:
+* header files to /usr/local/include/blendint
+* install binary files to /usr/local/lib/libblendint.*
+* data files to /usr/local/share/blendint
+
+Use cmake option -DCMAKE_INSTALL_PREFIX="your folder" to change the destination.
 
 To build static library, add cmake option:
 `-DBUILD_STATIC_LIBRARY=TRUE` instead.

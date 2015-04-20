@@ -23,9 +23,8 @@ file. The license is also included at the top of each source file.
 BlendInt comes bundled with a number of dependencies, each with its
 own license:
 
-* [CppEvents](http://code.google.com/p/cpp-events/) for
-  sending/receiving events between objects, it's released under MIT
-  License, developed by Nickolas V. Pohilets (pohil...@gmail.com).
+* BlendInt use libCppEvents for sending/receiving events between objects,
+  which is released under MIT License.
 * [GLFW](http://www.glfw.org) 3.1+ - used in some demos and unit
   tests, released under zlib/libpng license.
 * [GLM](http://glm.g-truc.net) - a header only C++ mathematics library

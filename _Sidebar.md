@@ -24,7 +24,7 @@
 	- Draw
 		+ Draw with OpenGL APIs
 		+ Draw with Predefined Shaders
-	- [Use CppEvents](fast_delegate)
+	- [Use event framework](fast_delegate)
 	- Process HID events from window system
 	- Memory Management
 	- MVC for ListView/TreeView
