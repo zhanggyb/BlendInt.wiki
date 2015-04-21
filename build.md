@@ -14,7 +14,7 @@ Required:
 * [OpenImageIO](https://sites.google.com/site/openimageio/home) 1.1+
 * [boost](http://www.boost.org) (system, filesystem, thread)
 * [Freetype2](http://www.freetype.org)
-* [GLM](http://glm.g-truc.net) 0.9.5+
+* [GLM](http://glm.g-truc.net) 0.9.6.0+
 * [Fontconfig](http://freedesktop.org/wiki/Software/fontconfig/)
 * [GLFW](http://www.glfw.org) 3.1+
 
@@ -31,17 +31,28 @@ The packages required above can be install through
 [Homebrew](http://brew.sh):
 
 ```shell
-$ brew install cmake openimageio boost freetype fontconfig
+$ brew install cmake openimageio boost freetype fontconfig glm glfw3
 ```
 
 ### Install Dependencies in Linux
+
+> Note
+
+> Not all Linux distributions (e.g. Ubuntu 14.04, Fedora 21) provide GLFW 3.1+
+> or GLM 0.9.6.0+ in their default package repositories.
+>
+> In this case, you have to install the correct versions from source manually:
+>
+> https://github.com/g-truc/glm/releases
+>
+> https://github.com/glfw/glfw/releases
 
 #### Install Dependencies in ArchLinux
 
 Use Pacman in ArchLinux:
 
 ```shell
-$ sudo pacman -S cmake openimageio boost freetype fontconfig
+$ sudo pacman -S cmake openimageio boost freetype fontconfig glm glfw
 ```
 
 #### Install Dependencies in Ubuntu
@@ -60,7 +71,7 @@ Install packages required by BlendInt:
 $ sudo apt-get install cmake libopenimageio-dev libboost-dev libboost-filesystem-dev libboost-system-dev libboost-thread-dev libfreetype6-dev libfontconfig1-dev mesa-common-dev libgl1-mesa-dev libglu1-mesa-dev
 ```
 
-Install packages required by GLFW3.1:
+Install packages required by GLFW3.1 if you need to install it from source code:
 
 ```shell
 $ sudo apt-get install libxrandr-dev libxinerama-dev libxi-dev libxcursor-dev
@@ -82,7 +93,7 @@ Install packages required by BlendInt:
 $ sudo yum install cmake OpenImageIO-devel boost-devel freetype-devel fontconfig-devel mesa-libGL-devel mesa-libGLU-devel
 ```
 
-Install packages required by GLFW3.1:
+Install packages required by GLFW3.1 if you need to install it from source code:
 
 ```shell
 $ sudo yum install libXrandr-devel libXinerama-devel libXi-devel libXcursor-devel
@@ -95,24 +106,6 @@ Use git to checkout the latest master:
 ```shell
 $ git clone https://github.com/zhanggyb/BlendInt.git
 ```
-
-If you want to compile the latest GLFW too, checkout the 'extern/glfw'
-submodule:
-
-```shell
-$ git submodule update --init extern/glfw
-```
-
-> Note
-
-> Not all Linux distribution (e.g. Ubuntu 14.04) provides GLFW 3.1+.
->
-> You should allways checkout this submodule if you are using such distro,
-> add a cmake option to build this submodule: -DWITH_BUILTIN_GLFW3=ON
-> (this will also install glfw3 headers and binary library to
-> CMAKE_INSTALL_PREFIX if you run *make install*)
->
-> Otherwise, please install the correct GLFW manually.
 
 If you want to build some demos too, checkout the 'demo' submodule:
 
@@ -142,8 +135,6 @@ Available cmake options:
 -DCMAKE_INSTALL_PREFIX=[base path to install BlendInt (default: /usr/local)]
 
 -DBUILD_STATIC_LIBRARY		// Build static library instead of shared (default: OFF)
--DWITH_BUILTIN_GLFW3		// Build with built-in GLFW3.1 source (default: OFF)
--DWITH_BUILTIN_GLM			// Build with built-in GLM headers (default: OFF)
 -DENABLE_OPENCV				// Enable OpenCV support (default: OFF)
 -DWITH_GPERFTOOLS			// Build with Google perftools option (default: OFF)
 -DWITH_GLFW3_DEMO			// Build GLFW3 demos (default: OFF)
