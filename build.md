@@ -197,7 +197,9 @@ By default it will install:
 * pkgconfig to /usr/local/lib/pkgconfig/blendint.pc
 * data files to /usr/local/share/blendint
 
+*You can check the install_maifest.txt in the build directory for a detailed
+list*
+
 Use cmake option -DCMAKE_INSTALL_PREFIX="your folder" to change the destination.
 
-To build static library, add cmake option:
-`-DBUILD_STATIC_LIBRARY=TRUE` instead.
+To build static library, add cmake option: `-DBUILD_STATIC_LIBRARY=TRUE`.
