@@ -193,7 +193,8 @@ after build the source code.
 
 By default it will install:
 * header files to /usr/local/include/blendint
-* install binary files to /usr/local/lib/libblendint.*
+* binary library to /usr/local/lib/libblendint.* (.so or .a)
+* pkgconfig to /usr/local/lib/pkgconfig/blendint.pc
 * data files to /usr/local/share/blendint
 
 Use cmake option -DCMAKE_INSTALL_PREFIX="your folder" to change the destination.

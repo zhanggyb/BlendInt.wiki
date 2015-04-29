@@ -14,6 +14,8 @@
 	- Fontconfig and Fonts
 	- Compile with BlendInt
 		- "Hello World" example
+		- Eclipse
+		- Xcode
 	- Tips
 		- Use BlendInt in real time app
 		- Use BlendInt in non-real time app

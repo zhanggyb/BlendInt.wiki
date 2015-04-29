@@ -37,8 +37,8 @@ The source code of libCppEvent in BlendInt:
 
 | Folder        | Remark   |
 | --------      | --------  |
-| <Source Dir>/intern/blendint/include/cppevent     | Header |
-| <Source Dir>/intern/blendint/source/cppevent       |   Source   |
+| <Source Dir>/include/blendint/cppevent     | Header |
+| <Source Dir>/lib/cppevent       |   Source   |
 
 ## Tiny introduction of events
 

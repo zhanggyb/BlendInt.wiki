@@ -14,8 +14,6 @@
 ├── doc                           # documentation
 ├── editor                        # the UI editor
 ├── extern                        # external source
-│   ├── glfw                      # submodule of GLFW current master
-│   ├── glm                       # GLM headers
 │   └── rapidxml                  # RapidXML headers
 ├── intern
 │   └── blendint

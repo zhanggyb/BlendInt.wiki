@@ -6,10 +6,10 @@ BlendInt is a lightweight C++ GUI toolkit for building cross-platform
 application with [Blender](http://www.blender.org)-like style,
 originally written for my own use.
 
-**Please be noted that this project is under heavy
+<font color="#FF1F1F">**Please be noted that this project is under heavy
 development. Support cannot be guaranteed and it may not function as
 you expect. Besides, the Wiki page is under construction and the API
-may also change at any time.**
+may also change at any time.**</font>
 
 BlendInt currently lives on
 [GitHub](https://github.com/zhanggyb/BlendInt).
@@ -23,13 +23,9 @@ file. The license is also included at the top of each source file.
 BlendInt comes bundled with a number of dependencies, each with its
 own license:
 
-* BlendInt use libCppEvents for sending/receiving events between objects,
-  which is released under MIT License.
-* [GLFW](http://www.glfw.org) 3.1+ - used in some demos and unit
-  tests, released under zlib/libpng license.
-* [GLM](http://glm.g-truc.net) - a header only C++ mathematics library
-  for graphics software based on the OpenGL Shading Language (GLSL)
-  specification and released under the MIT license.
+* BlendInt use [libCppEvent](http://github.com/zhanggyb/libCppEvent)
+  for sending/receiving events between objects, which is released under
+  MIT License.
 * [RapidXml](http://rapidxml.sourceforge.net/) - The author of
   RapidXml is Marcin Kalicinski, use of this software is granted under
   one of the following two licenses: boost software license or MIT
